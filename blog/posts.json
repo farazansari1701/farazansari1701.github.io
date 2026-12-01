@@ -1,5 +1,59 @@
 [
   {
+    "slug": "whose-life-are-we-really-building",
+    "title": "Whose Life Are We Really Building?",
+    "seoTitle": "Whose Life Are We Really Building? | Faraz Ansari",
+    "description": "A personal reflection on manufactured ambitions, geographical choice, freedom, expectations and the lives we build with others.",
+    "deck": "On manufactured ambitions, geographical boundaries, the limitations of compatibility, and the possibility of building a life beyond what we originally imagined.",
+    "publishedAt": "2026-12-01T21:03:00+00:00",
+    "modifiedAt": "2026-12-01T21:03:00+00:00",
+    "approvedAt": "2026-12-01T21:02:53+00:00",
+    "entryDate": "2026-12-01",
+    "answerCount": 0,
+    "editorialBasis": "standalone-approved",
+    "standaloneApproved": true,
+    "approvedForPublication": true,
+    "privacyChecked": true,
+    "category": "Personal perspectives",
+    "categoryUrl": "/blog/topics/personal-perspectives/",
+    "keywords": [
+      "manufactured ambitions",
+      "social media and desire",
+      "geographical compatibility",
+      "migration and belonging",
+      "love and relationships",
+      "personal freedom",
+      "changing ambitions"
+    ],
+    "heroPrefix": "personal-2026-12-01-whose-life",
+    "heroWidth": 1600,
+    "heroHeight": 900,
+    "heroAlt": "Editorial illustration of a figure at converging roads, representing choice and freedom to reconsider the future.",
+    "heroCaption": "Perhaps companionship is about finding someone with whom the definition of a good life can evolve.",
+    "sources": [
+      {
+        "name": "Allama Iqbal — Sitaron Se Aage Jahaan Aur Bhi Hain (Bal-e-Jibril)",
+        "url": "https://www.rekhta.org/couplets/sitaaron-se-aage-jahaan-aur-bhii-hain-allama-iqbal-couplets",
+        "context": "Original couplet and attribution; English rendering is original."
+      },
+      {
+        "name": "The Qur'an — Surah Al-Hujurat (49:13)",
+        "url": "https://quran.com/49/13",
+        "context": "Reflection on humanity's diversity and coming to know one another."
+      },
+      {
+        "name": "The Qur'an — Surah Ar-Rum (30:21)",
+        "url": "https://quran.com/30/21",
+        "context": "Reflection on tranquillity, affection and mercy in companionship."
+      }
+    ],
+    "url": "/blog/whose-life-are-we-really-building/",
+    "date": "2026-12-01",
+    "author": "Faraz Ansari",
+    "status": "published",
+    "wordCount": 2052
+  },
+  {
     "slug": "ai-search-visibility-search-console-measurement-2026",
     "title": "AI search visibility: what Search Console can actually measure",
     "seoTitle": "AI Search Visibility Measurement in 2026 | Faraz Ansari",
@@ -589,7 +643,7 @@
     "date": "2026-10-29",
     "author": "Faraz Ansari",
     "status": "published",
-    "wordCount": 1622
+    "wordCount": 1642
   },
   {
     "slug": "ga4-key-events-enquiry-measurement-audit",
