@@ -141,3 +141,5 @@ I would like to bring that same patience to the way I understand a person—incl
 Related reflection: [Someone Will Be Disappointed](/blog/someone-will-be-disappointed/) considers how care, expectations and personal freedom can pull in different directions.
 
 Related reflection: [The Strange Certainty of Forever](/blog/the-strange-certainty-of-forever/) asks what we are seeking when we promise someone a lifetime.
+
+Related reflection: [Whose Life Are We Really Building?](/blog/whose-life-are-we-really-building/) explores how ambition, place and expectations shape the lives we imagine sharing.
