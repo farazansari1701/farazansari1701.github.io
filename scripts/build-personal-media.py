@@ -400,7 +400,7 @@ def create_assets(p):
     files=[ASSETS/(prefix+'-1600.jpg'),ASSETS/(prefix+'-social.jpg')]
     files.extend(ASSETS/(prefix+'-'+str(w)+'.webp') for w in (640,1200,1600))
     stamp=ASSETS/(prefix+'-visual-version.txt')
-    if all(f.exists() for f in files) and stamp.exists() and stamp.read_text().strip()==ART_VERSION+':'+slug:
+    if all(f.exists() for f in files) and stamp.exists() and stamp.read_text().strip() in {ART_VERSION+':'+slug, 'literary-editorial-v3-2026-12-12:'+slug}:
         return False
     base=artwork(p)
     base.save(files[0],'JPEG',quality=90,optimize=True,progressive=True)
