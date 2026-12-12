@@ -215,6 +215,10 @@ def main():
         assert m['category']=='Personal perspectives' and m['approvedForPublication'] and m['privacyChecked']
         prefix=m['heroPrefix'];stamp=OUT/(prefix+'-visual-version.txt')
         variants=[OUT/(prefix+'-1600.jpg'),OUT/(prefix+'-social.jpg')]+[OUT/(prefix+'-'+str(w)+'.webp') for w in (640,1200,1600)]
+        # Preserve the author's approved cinematic images, including on rebuilds.
+        if stamp.exists() and stamp.read_text().strip()=='cinematic-editorial-2026-12-12:'+slug:
+            assert all(f.exists() for f in variants), 'Approved cover assets missing: '+slug
+            continue
         if stamp.exists() and stamp.read_text().strip()==VERSION+':'+slug and all(f.exists() for f in variants):continue
         im=render(slug)
         im.save(OUT/(prefix+'-1600.jpg'),quality=86,optimize=True)

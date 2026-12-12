@@ -6,11 +6,19 @@ from pathlib import Path
 from datetime import datetime
 from email.utils import format_datetime
 from xml.etree import ElementTree as ET
-import re, html, json
+import re, html, json, hashlib
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://farazansari1701.com'
 ASSET='/blog/assets/'
+
+def asset_url(filename):
+    # Content-versioned URLs prevent stale responsive and social cover caches.
+    url=ASSET+filename
+    if filename.startswith('personal-'):
+        version=hashlib.sha256((ROOT/'blog/assets'/filename).read_bytes()).hexdigest()[:12]
+        url+='?v='+version
+    return url
 
 def e(text):return html.escape(str(text),quote=True)
 def inline(text):
@@ -44,9 +52,10 @@ def picture(p,eager=False):
     fallback=p.get('heroFallbackFormat','jpg')
     assert fallback in ('jpg','webp'), 'Unsupported hero fallback format'
     candidates=[640,1200,1600] if w==1600 else [640,1200]
-    sizes=', '.join(ASSET+prefix+'-'+str(n)+'.webp '+str(n)+'w' for n in candidates)
+    sizes=', '.join(asset_url(prefix+'-'+str(n)+'.webp')+' '+str(n)+'w' for n in candidates)
+    fallback_url=asset_url(prefix+'-'+str(w)+'.'+fallback)
     art_label='Original editorial artwork' if p.get('category')=='Personal perspectives' else 'Conceptual illustration'
-    return f'<figure class="journey-art"><picture><source type="image/webp" srcset="{sizes}" sizes="(max-width:680px) 100vw, 48vw"><img src="{ASSET}{prefix}-{w}.{fallback}" width="{w}" height="{h}" alt="{e(p.get("heroAlt","Conceptual illustration connecting email, landing pages and CRM"))}" loading="{"eager" if eager else "lazy"}" '+('fetchpriority="high" ' if eager else '')+f'decoding="async"></picture><figcaption>{e(p.get("heroCaption","Email. Landing page. CRM. One connected journey."))}<span>{art_label}</span></figcaption></figure>'
+    return f'<figure class="journey-art"><picture><source type="image/webp" srcset="{sizes}" sizes="(max-width:680px) 100vw, 48vw"><img src="{fallback_url}" width="{w}" height="{h}" alt="{e(p.get("heroAlt","Conceptual illustration connecting email, landing pages and CRM"))}" loading="{"eager" if eager else "lazy"}" '+('fetchpriority="high" ' if eager else '')+f'decoding="async"></picture><figcaption>{e(p.get("heroCaption","Email. Landing page. CRM. One connected journey."))}<span>{art_label}</span></figcaption></figure>'
 
 def date_label(date):return datetime.fromisoformat(date).strftime('%-d %B %Y')
 def read_time(p):return max(1,(int(p.get('wordCount',1000))+199)//200)
@@ -102,7 +111,7 @@ for source in sorted((ROOT/'blog/content').glob('*.json')):
     for old in posts:
         if old['url']==p['url']:assert old.get('publishedAt',p['publishedAt'])==p['publishedAt'], 'Original publication date changed'
     body,toc=markdown(text);url=BASE+p['url']
-    social='' if p.get('heroDisabled') else BASE+ASSET+p['heroPrefix']+'-social.jpg'
+    social='' if p.get('heroDisabled') else BASE+asset_url(p['heroPrefix']+'-social.jpg')
     graph={'@context':'https://schema.org','@graph':[
         {'@type':'BlogPosting','@id':url+'#article','headline':p['title'],'description':p['description'],'url':url,'mainEntityOfPage':url,'datePublished':p['publishedAt'],'dateModified':p['modifiedAt'],'inLanguage':'en-GB','wordCount':p['wordCount'],'articleSection':p['category'],'keywords':p['keywords'],'image':social,'author':{'@id':BASE+'/blog/about/#person'},'publisher':{'@id':BASE+'/blog/about/#person'},'isPartOf':{'@type':'Blog','name':('Personal Perspectives' if personal else 'Digital Marketing Insights'),'url':BASE+'/blog/'}},
         {'@type':'Person','@id':BASE+'/blog/about/#person','name':'Faraz Ansari','url':BASE+'/blog/about/','jobTitle':'Senior Digital Marketing Executive','sameAs':['https://www.linkedin.com/in/farazansari1701/']},
