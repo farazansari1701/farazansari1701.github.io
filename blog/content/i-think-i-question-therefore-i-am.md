@@ -266,4 +266,4 @@ But am I truly living consciously, or merely conscious of being alive?
 
 **And if those are different things, how much of my life have I already lived without understanding the difference?**
 
-Related reflections: [Why Is Life?](/blog/why-is-life/), [What Was Ever Mine?](/blog/what-was-ever-mine/) and [The Freedom to Remain Unfinished](/blog/the-freedom-to-remain-unfinished/).
+Related reflections: [Why Is Life?](/blog/why-is-life/), [What Was Ever Mine?](/blog/what-was-ever-mine/), [The Freedom to Remain Unfinished](/blog/the-freedom-to-remain-unfinished/) and [When Did a Question Become Disrespect?](/blog/when-did-a-question-become-disrespect/).
