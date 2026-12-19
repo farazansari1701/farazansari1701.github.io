@@ -1,5 +1,62 @@
 [
   {
+    "slug": "when-did-a-question-become-disrespect",
+    "title": "When Did a Question Become Disrespect?",
+    "seoTitle": "When Did a Question Become Disrespect? | Faraz Ansari",
+    "description": "A personal essay on questioning inherited beliefs, generational authority and the right to think independently while treating family with respect.",
+    "deck": "On inherited beliefs, generational authority, and the strange moment a child becomes old enough to think differently.",
+    "publishedAt": "2026-12-19T22:00:13.369+00:00",
+    "modifiedAt": "2026-12-19T22:00:13.369+00:00",
+    "approvedAt": "2026-12-19T22:00:13.369+00:00",
+    "entryDate": "2026-12-19",
+    "answerCount": 0,
+    "editorialBasis": "standalone-approved",
+    "standaloneApproved": true,
+    "approvedForPublication": true,
+    "privacyChecked": true,
+    "category": "Personal perspectives",
+    "categoryUrl": "/blog/topics/personal-perspectives/",
+    "keywords": [
+      "Generational differences",
+      "critical thinking",
+      "inherited beliefs",
+      "family expectations",
+      "independent thought"
+    ],
+    "heroPrefix": "personal-2026-12-19-question-disrespect",
+    "heroWidth": 1600,
+    "heroHeight": 900,
+    "heroAlt": "An old open book and a blank notebook on opposite sides of a wooden table, symbolising inherited beliefs and independent questioning.",
+    "heroCaption": "Can we inherit wisdom without surrendering the freedom to question?",
+    "sources": [
+      {
+        "name": "Mirza Ghalib — Har ek baat pe kahte ho tum ki tu kya hai (ghazal)",
+        "url": "https://www.rekhta.org/ghazals/har-ek-baat-pe-kahte-ho-tum-ki-tuu-kyaa-hai-mirza-ghalib-ghazals",
+        "context": "Original Urdu and attribution; English rendering prepared for this essay."
+      },
+      {
+        "name": "Qur'an — Al-Baqarah 2:170",
+        "url": "https://quran.com/2/170",
+        "context": "Reliance on inherited beliefs without understanding or guidance."
+      },
+      {
+        "name": "Qur'an — Al-Isra 17:36",
+        "url": "https://quran.com/17/36",
+        "context": "Dr Mustafa Khattab's translation; knowledge and accountability."
+      },
+      {
+        "name": "Qur'an — Al-Isra 17:23",
+        "url": "https://quran.com/17/23",
+        "context": "Honour and respectful speech towards parents."
+      }
+    ],
+    "url": "/blog/when-did-a-question-become-disrespect/",
+    "date": "2026-12-19",
+    "author": "Faraz Ansari",
+    "status": "published",
+    "wordCount": 1471
+  },
+  {
     "slug": "whose-life-are-we-really-building",
     "title": "Whose Life Are We Really Building?",
     "seoTitle": "Whose Life Are We Really Building? | Faraz Ansari",
@@ -118,7 +175,7 @@
     "description": "A deeply personal essay questioning consciousness, identity, memory, time, loss, faith and what it means to be truly alive.",
     "deck": "But who is this 'I' that thinks? And why am I conscious of being alive at all?",
     "publishedAt": "2026-11-17T21:17:18.693+00:00",
-    "modifiedAt": "2026-11-17T21:44:43.874+00:00",
+    "modifiedAt": "2026-12-19T22:00:13.369+00:00",
     "approvedAt": "2026-11-17T21:13:17+00:00",
     "entryDate": "2026-11-17",
     "answerCount": 0,
@@ -176,7 +233,7 @@
     "date": "2026-11-17",
     "author": "Faraz Ansari",
     "status": "published",
-    "wordCount": 2113
+    "wordCount": 2119
   },
   {
     "slug": "what-was-ever-mine",
